@@ -9,12 +9,6 @@ This repository contains the data processing pipeline and figure-generation code
 
 We estimate greenhouse gas emissions from the international and domestic transport of food commodities for **~180 countries** and **~90 food commodities** over **2010–2023**. The pipeline links bilateral food trade flows with mode-specific transport emission factors, using machine-learning-predicted transport mode shares from the BACI database to disaggregate emissions across air, maritime, land, and domestic transport.
 
-Key results:
-- Global food transport emits approximately **0.24 Gt CO₂ (WTW)** per year (2019–2023 average)
-- International (bilateral) transport accounts for ~70% of total food transport emissions
-- Maritime shipping dominates international emissions; domestic road transport dominates domestic emissions
-- High-calorie, high-volume commodities (wheat, maize, soybeans, rice) drive the bulk of transport emissions
-
 ---
 
 ## Repository Structure
@@ -40,45 +34,6 @@ Key results:
 
 ---
 
-## Methodology
-
-### System boundary
-
-Emissions are estimated for the **transport stage** of the food supply chain — from producer country to consumer country. This covers:
-
-- **Well-to-Wheel (WTW)**: total lifecycle emissions of the fuel used in transport
-- **Tank-to-Wheel (TTW)**: direct combustion emissions only
-- **Well-to-Tank (WTT)**: upstream fuel production emissions
-
-On-farm, processing, packaging, and retail emissions are **not** included in this pipeline (see paper for full supply-chain accounting).
-
-### Transport modes
-
-| Mode | Coverage | Emission factor source |
-|------|----------|------------------------|
-| Maritime | International sea routes | GlobalDigitalTwin bilateral route database |
-| Air | International air routes | GlobalDigitalTwin bilateral route database |
-| Land (road + rail) | International overland routes | GlobalDigitalTwin bilateral route database |
-| Domestic | Within-country transport | GlobalDigitalTwin domestic network |
-
-### Mode-split allocation
-
-For each bilateral trade flow (origin country → destination country → commodity), the fraction shipped by each mode is estimated using machine-learning predictions derived from the BACI customs data:
-
-1. **BACI mode predictions** are available at the HS6 product level for 2015, 2020, and 2022.
-2. Predictions are mapped from HS6 to FAO item codes using the FAO HS concordance (cascading HS6 → HS4 → HS2 matching).
-3. For trade flows without BACI coverage, the cheapest available mode (by transport cost per tonne) is used as a fallback.
-4. Domestic flows (same origin and destination country) are assigned 100% domestic mode.
-
-### Emission calculation
-
-```
-WTW_emissions_tCO2 = Value_mode [tonnes]  ×  WTW_kgCO2_t [kgCO2/tonne]  /  1000
-```
-
-where `Value_mode` is the trade quantity allocated to a specific mode, and `WTW_kgCO2_t` is the bilateral route emission factor for that mode and commodity.
-
----
 
 ## Pipeline
 
@@ -215,7 +170,7 @@ pip install pyreadr
 
 If you use this code or the derived data, please cite:
 
-> [Author names]. (2025). Consumption-based food transport emissions: A bilateral mode-specific accounting framework. *Nature Food*. [DOI TBD]
+> [Bajaj et al.]. (2025). Consumption-based food transport emissions: A bilateral mode-specific accounting framework. [DOI TBD]
 
 ---
 
