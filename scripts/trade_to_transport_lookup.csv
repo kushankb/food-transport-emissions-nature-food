@@ -1,0 +1,209 @@
+Item_Code,Transport_Commodity
+15.0,Wheat and products
+27.0,Rice and products
+44.0,Barley and products
+56.0,Maize and products
+71.0,Rye and products
+75.0,Oats
+79.0,Millet and products
+83.0,Sorghum and products
+89.0,"Cereals, Other"
+92.0,"Cereals, Other"
+94.0,"Cereals, Other"
+97.0,"Cereals, Other"
+101.0,"Cereals, Other"
+103.0,"Cereals, Other"
+108.0,"Cereals, Other"
+116.0,Potatoes and products
+122.0,Sweet potatoes
+125.0,Cassava and products
+135.0,"Roots, Other"
+136.0,"Roots, Other"
+137.0,Yams
+149.0,"Roots, Other"
+176.0,Beans
+181.0,"Pulses, Other and products"
+187.0,Peas
+191.0,"Pulses, Other and products"
+195.0,"Pulses, Other and products"
+197.0,"Pulses, Other and products"
+201.0,"Pulses, Other and products"
+203.0,"Pulses, Other and products"
+205.0,"Pulses, Other and products"
+210.0,"Pulses, Other and products"
+211.0,"Pulses, Other and products"
+216.0,Nuts and products
+217.0,Nuts and products
+220.0,Nuts and products
+221.0,Nuts and products
+222.0,Nuts and products
+223.0,Nuts and products
+224.0,Nuts and products
+225.0,Nuts and products
+226.0,Nuts and products
+234.0,Nuts and products
+236.0,Soyabeans
+242.0,Groundnuts
+249.0,Coconuts - Incl Copra
+254.0,Palm Oil
+260.0,Rape and Mustardseed
+263.0,"Oilcrops, Other"
+265.0,"Oilcrops, Other"
+267.0,Sunflower seed
+270.0,Rape and Mustardseed
+275.0,"Oilcrops, Other"
+277.0,"Oilcrops, Other"
+280.0,"Oilcrops, Other"
+289.0,Sesame seed
+292.0,Rape and Mustardseed
+296.0,"Oilcrops, Other"
+299.0,"Oilcrops, Other"
+305.0,"Oilcrops, Other"
+310.0,"Oilcrops, Other"
+311.0,"Oilcrops, Other"
+328.0,"Oilcrops, Other"
+333.0,"Oilcrops, Other"
+336.0,"Oilcrops, Other"
+339.0,"Oilcrops Oil, Other"
+358.0,"Vegetables, other"
+366.0,"Vegetables, other"
+367.0,"Vegetables, other"
+372.0,"Vegetables, other"
+373.0,"Vegetables, other"
+388.0,Tomatoes and products
+393.0,"Vegetables, other"
+394.0,"Vegetables, other"
+397.0,"Vegetables, other"
+399.0,"Vegetables, other"
+401.0,"Vegetables, other"
+402.0,Onions
+403.0,Onions
+406.0,"Vegetables, other"
+407.0,Onions
+414.0,"Vegetables, other"
+417.0,"Vegetables, other"
+420.0,"Vegetables, other"
+423.0,"Vegetables, other"
+426.0,"Vegetables, other"
+430.0,"Vegetables, other"
+446.0,"Vegetables, other"
+449.0,"Vegetables, other"
+459.0,"Vegetables, other"
+461.0,"Vegetables, other"
+463.0,"Vegetables, other"
+486.0,Bananas
+489.0,Plantains
+490.0,"Oranges, Mandarines"
+495.0,"Oranges, Mandarines"
+497.0,"Lemons, Limes and products"
+507.0,Grapefruit and products
+512.0,"Citrus, Other"
+515.0,Apples and products
+521.0,"Fruits, other"
+523.0,"Fruits, other"
+526.0,"Fruits, other"
+530.0,"Fruits, other"
+531.0,"Fruits, other"
+534.0,"Fruits, other"
+536.0,"Fruits, other"
+541.0,"Fruits, other"
+542.0,"Fruits, other"
+544.0,"Fruits, other"
+547.0,"Fruits, other"
+549.0,"Fruits, other"
+550.0,"Fruits, other"
+552.0,"Fruits, other"
+554.0,"Fruits, other"
+558.0,"Fruits, other"
+560.0,Grapes and products (excl wine)
+567.0,"Fruits, other"
+568.0,"Fruits, other"
+569.0,"Fruits, other"
+571.0,"Fruits, other"
+572.0,"Fruits, other"
+574.0,Pineapples and products
+577.0,Dates
+587.0,"Fruits, other"
+591.0,"Fruits, other"
+592.0,"Fruits, other"
+600.0,"Fruits, other"
+603.0,"Fruits, other"
+619.0,"Fruits, other"
+656.0,Coffee and products
+661.0,Cocoa Beans and products
+667.0,Tea (including mate)
+671.0,Pepper
+677.0,"Spices, Other"
+687.0,"Spices, Other"
+689.0,"Spices, Other"
+692.0,Cloves
+693.0,"Spices, Other"
+698.0,"Spices, Other"
+702.0,"Spices, Other"
+711.0,"Spices, Other"
+720.0,"Spices, Other"
+723.0,"Spices, Other"
+748.0,"Spices, Other"
+754.0,"Spices, Other"
+771.0,Sugar cane
+777.0,Sugar beet
+780.0,Sugar (Raw Equivalent)
+782.0,Sugar (Raw Equivalent)
+788.0,Sugar (Raw Equivalent)
+789.0,Sugar (Raw Equivalent)
+800.0,"Spices, Other"
+809.0,"Spices, Other"
+813.0,"Spices, Other"
+821.0,"Spices, Other"
+826.0,"Spices, Other"
+836.0,"Spices, Other"
+867.0,Bovine Meat
+868.0,Bovine Meat
+869.0,"Offals, Edible"
+882.0,Milk - Excluding Butter
+919.0,Milk - Excluding Butter
+947.0,"Offals, Edible"
+948.0,Milk - Excluding Butter
+949.0,Milk - Excluding Butter
+951.0,Milk - Excluding Butter
+955.0,Milk - Excluding Butter
+957.0,"Butter, Ghee"
+977.0,Mutton & Goat Meat
+978.0,"Offals, Edible"
+979.0,"Fats, Animals, Raw"
+982.0,Milk - Excluding Butter
+987.0,Milk - Excluding Butter
+995.0,Milk - Excluding Butter
+1017.0,Mutton & Goat Meat
+1018.0,"Offals, Edible"
+1019.0,"Fats, Animals, Raw"
+1020.0,Milk - Excluding Butter
+1025.0,Milk - Excluding Butter
+1035.0,Pigmeat
+1036.0,Pigmeat
+1037.0,"Offals, Edible"
+1058.0,Poultry Meat
+1062.0,Eggs
+1069.0,Poultry Meat
+1073.0,Poultry Meat
+1080.0,Poultry Meat
+1089.0,Poultry Meat
+1091.0,Eggs
+1097.0,Bovine Meat
+1098.0,"Offals, Edible"
+1108.0,Bovine Meat
+1111.0,Mutton & Goat Meat
+1127.0,Poultry Meat
+1128.0,"Offals, Edible"
+1129.0,Poultry Meat
+1130.0,Poultry Meat
+1141.0,Poultry Meat
+1151.0,Poultry Meat
+1158.0,Poultry Meat
+1163.0,Poultry Meat
+1166.0,Poultry Meat
+1176.0,"Spices, Other"
+1182.0,"Spices, Other"
+1183.0,"Spices, Other"
+1185.0,"Spices, Other"
+2545.0,"Marine Fish, Other"

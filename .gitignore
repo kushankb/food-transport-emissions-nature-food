@@ -1,0 +1,37 @@
+# Large data files
+*.rds
+*.csv.gz
+*.parquet
+data/raw/
+
+# Kastner data directory — exclude large .rds, keep metadata xlsx
+data/Kastner_2010_2020/*.rds
+!data/Kastner_2010_2020/metadata_level1_tracing.xlsx
+
+# Large outputs (too large for git)
+outputs/TimeSeries_withModeSplitTrade/*.csv
+outputs/TimeSeries_withModeSplitTrade/*.parquet
+
+# Keep figures and small sample data
+!outputs/figures/
+!data/sample/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+dist/
+build/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
