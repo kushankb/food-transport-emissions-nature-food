@@ -3,7 +3,7 @@
 This repository contains the data processing pipeline and figure-generation code accompanying the paper:
 
 > **Consumption-Based Food Transport Emissions: A Bilateral Mode-Specific Accounting Framework**
-> *Submitted to Nature Food*
+
 
 ## Overview
 
