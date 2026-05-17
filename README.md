@@ -11,6 +11,22 @@ We estimate greenhouse gas emissions from the international and domestic transpo
 
 ---
 
+## Input Data Sources (With Links)
+
+The core input datasets used in this repository come from the following sources:
+
+- **Transport costs / route modeling context:** [Nature Food article](https://www.nature.com/articles/s43016-024-01087-7)
+- **Bilateral food trade dataset basis:**
+   Kastner, T. *Tracing distant environmental impacts of agricultural products from a consumer perspective.* Ecological Economics 9 (2011).
+   (This repository uses an iteration/extension of the Kastner trade data.)
+- **Transport emission factors:** [IEA MoMo (Mobility Model)](https://www.iea.org/data-and-statistics/data-tools/mobility-model)
+- **Bilateral mode shares (trade mode split):** BACI-based predictions (see CEPII BACI dataset: [https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37))
+- **Commodity concordance:** FAO item code concordance used to map HS product codes to FAO food items
+
+For file-level placement instructions and required folder structure, see `data/README.md`.
+
+---
+
 ## Repository Structure
 
 ```

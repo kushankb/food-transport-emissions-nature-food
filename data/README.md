@@ -12,6 +12,14 @@ This directory contains metadata and small lookup files committed to the reposit
 
 All large raw data files must be obtained from their original sources and placed at paths matching your `EXTERNAL_DATA_ROOT` setting in the configuration cell of each notebook.
 
+### Source links and citations
+
+- **Transport costs / route modeling context:** [Nature Food (2024)](https://www.nature.com/articles/s43016-024-01087-7)
+- **Kastner trade-data basis:**
+  Kastner, T. *Tracing distant environmental impacts of agricultural products from a consumer perspective.* Ecological Economics 9 (2011).
+- **Transport emission factor framework:** [IEA MoMo (Mobility Model)](https://www.iea.org/data-and-statistics/data-tools/mobility-model)
+- **BACI reference source:** [CEPII BACI database](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37)
+
 ### 1. GlobalDigitalTwin transport emission factors
 
 **Source:** GlobalDigitalTwin project (contact data custodian for access)
