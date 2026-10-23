@@ -10,6 +10,9 @@ Total Transport Commodities: 83
 
 Mapping Type: MANY-TO-ONE (multiple trade items can map to same transport commodity)
 """
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import config
 
 import pandas as pd
 
@@ -302,10 +305,10 @@ TRADE_TO_TRANSPORT_MAPPING = {
     572: 'Fruits, other',           # Avocados
 
     574: 'Pineapples and products', # Pineapples
-    575: 'Pineapples and products', # Pineapples, juice, single-strength
-    576: 'Pineapples and products', # Pineapples, juice, concentrated
-    577: 'Pineapples and products', # Pineapples, canned
-
+    # Codes 575-576 and a former 577 'Pineapples, canned' entry were removed:
+    # none exists in the source dataset, which carries pineapple only as 574.
+    # The duplicate 577 key they created was silently resolved by Python in
+    # favour of the correct 'Dates' mapping below, so no result was affected.
     577: 'Dates',                   # Dates
 
     587: 'Fruits, other',           # Persimmons
@@ -397,7 +400,8 @@ TRADE_TO_TRANSPORT_MAPPING = {
     898: 'Butter, Ghee',            # Butter of buffalo milk
     899: 'Butter, Ghee',            # Ghee, butteroil of buffalo milk
 
-    982: 'Fats, Animals, Raw',      # Fat, sheep
+    # (982 is 'Raw milk of sheep' in the source dataset, mapped below; a
+    #  former 'Fat, sheep' entry under the same code was removed)
 
     1022: 'Fats, Animals, Raw',     # Fat, goats
 
@@ -648,7 +652,7 @@ if __name__ == "__main__":
     print(df_lookup.head(20).to_string(index=False))
 
     # Save to CSV
-    output_file = '/Users/kushankbajaj/Library/CloudStorage/OneDriveFileProvider-FoodandAgricultureOrganization/Consumption_based_emissions/Scripts/trade_to_transport_lookup.csv'
+    output_file = str(config.TRADE_TRANSPORT_LOOKUP)
     df_lookup.to_csv(output_file, index=False)
     print(f"\n✓ Saved lookup table to: {output_file}")
 

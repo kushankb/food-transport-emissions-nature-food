@@ -1,0 +1,200 @@
+iso3,country_name,label
+AFG,Afghanistan,Afghanistan
+AGO,Angola,Angola
+ALB,Albania,Albania
+ARE,United Arab Emirates,UAE
+ARG,Argentina,Argentina
+ARM,Armenia,Armenia
+ATG,Antigua and Barbuda,Antigua & Barbuda
+AUS,Australia,Australia
+AUT,Austria,Austria
+AZE,Azerbaijan,Azerbaijan
+BDI,Burundi,Burundi
+BEL,Belgium,Belgium
+BEN,Benin,Benin
+BFA,Burkina Faso,Burkina Faso
+BGD,Bangladesh,Bangladesh
+BGR,Bulgaria,Bulgaria
+BHR,Bahrain,Bahrain
+BHS,Bahamas,Bahamas
+BIH,Bosnia and Herzegovina,Bosnia & Herzegovina
+BLR,Belarus,Belarus
+BLZ,Belize,Belize
+BOL,Bolivia,Bolivia
+BRA,Brazil,Brazil
+BRB,Barbados,Barbados
+BRN,Brunei Darussalam,Brunei Darussalam
+BTN,Bhutan,Bhutan
+BWA,Botswana,Botswana
+CAF,Central African Republic,Central African Rep.
+CAN,Canada,Canada
+CHE,Switzerland,Switzerland
+CHL,Chile,Chile
+CHN,China,China
+CIV,Cote d'Ivoire,Cote d'Ivoire
+CMR,Cameroon,Cameroon
+COD,Democratic Republic of the Congo,DR Congo
+COG,Congo,Congo
+COK,Cook Islands,Cook Islands
+COL,Colombia,Colombia
+COM,Comoros,Comoros
+CPV,Cabo Verde,Cabo Verde
+CRI,Costa Rica,Costa Rica
+CUB,Cuba,Cuba
+CYP,Cyprus,Cyprus
+CZE,Czechia,Czechia
+DEU,Germany,Germany
+DJI,Djibouti,Djibouti
+DMA,Dominica,Dominica
+DNK,Denmark,Denmark
+DOM,Dominican Republic,Dominican Republic
+DZA,Algeria,Algeria
+ECU,Ecuador,Ecuador
+EGY,Egypt,Egypt
+ERI,Eritrea,Eritrea
+ESP,Spain,Spain
+EST,Estonia,Estonia
+ETH,Ethiopia,Ethiopia
+F206,Sudan (former),Sudan (former)
+FIN,Finland,Finland
+FJI,Fiji,Fiji
+FRA,France,France
+FRO,Faroe Islands,Faroe Islands
+FSM,Micronesia,Micronesia
+GAB,Gabon,Gabon
+GBR,United Kingdom,United Kingdom
+GEO,Georgia,Georgia
+GHA,Ghana,Ghana
+GIN,Guinea,Guinea
+GMB,Gambia,Gambia
+GNB,Guinea-Bissau,Guinea-Bissau
+GNQ,Equatorial Guinea,Equatorial Guinea
+GRC,Greece,Greece
+GRD,Grenada,Grenada
+GTM,Guatemala,Guatemala
+GUY,Guyana,Guyana
+HKG,Hong Kong,Hong Kong
+HND,Honduras,Honduras
+HRV,Croatia,Croatia
+HTI,Haiti,Haiti
+HUN,Hungary,Hungary
+IDN,Indonesia,Indonesia
+IND,India,India
+IRL,Ireland,Ireland
+IRN,Iran,Iran
+IRQ,Iraq,Iraq
+ISL,Iceland,Iceland
+ISR,Israel,Israel
+ITA,Italy,Italy
+JAM,Jamaica,Jamaica
+JOR,Jordan,Jordan
+JPN,Japan,Japan
+KAZ,Kazakhstan,Kazakhstan
+KEN,Kenya,Kenya
+KGZ,Kyrgyzstan,Kyrgyzstan
+KHM,Cambodia,Cambodia
+KIR,Kiribati,Kiribati
+KNA,Saint Kitts and Nevis,St. Kitts and Nevis
+KOR,Republic of Korea,Republic of Korea
+KWT,Kuwait,Kuwait
+LAO,Lao People's Democratic Republic,Laos
+LBN,Lebanon,Lebanon
+LBR,Liberia,Liberia
+LBY,Libya,Libya
+LCA,Saint Lucia,Saint Lucia
+LKA,Sri Lanka,Sri Lanka
+LSO,Lesotho,Lesotho
+LTU,Lithuania,Lithuania
+LUX,Luxembourg,Luxembourg
+LVA,Latvia,Latvia
+MAC,Macao,Macao
+MAR,Morocco,Morocco
+MDA,Moldova,Moldova
+MDG,Madagascar,Madagascar
+MDV,Maldives,Maldives
+MEX,Mexico,Mexico
+MHL,Marshall Islands,Marshall Islands
+MKD,North Macedonia,North Macedonia
+MLI,Mali,Mali
+MLT,Malta,Malta
+MMR,Myanmar,Myanmar
+MNE,Montenegro,Montenegro
+MNG,Mongolia,Mongolia
+MOZ,Mozambique,Mozambique
+MRT,Mauritania,Mauritania
+MUS,Mauritius,Mauritius
+MWI,Malawi,Malawi
+MYS,Malaysia,Malaysia
+NAM,Namibia,Namibia
+NCL,New Caledonia,New Caledonia
+NER,Niger,Niger
+NGA,Nigeria,Nigeria
+NIC,Nicaragua,Nicaragua
+NIU,Niue,Niue
+NLD,Netherlands,Netherlands
+NOR,Norway,Norway
+NPL,Nepal,Nepal
+NRU,Nauru,Nauru
+NZL,New Zealand,New Zealand
+OMN,Oman,Oman
+PAK,Pakistan,Pakistan
+PAN,Panama,Panama
+PER,Peru,Peru
+PHL,Philippines,Philippines
+PNG,Papua New Guinea,Papua New Guinea
+POL,Poland,Poland
+PRI,Puerto Rico,Puerto Rico
+PRK,Democratic People's Republic of Korea,North Korea
+PRT,Portugal,Portugal
+PRY,Paraguay,Paraguay
+PSE,Palestine,Palestine
+PYF,French Polynesia,French Polynesia
+QAT,Qatar,Qatar
+ROU,Romania,Romania
+RUS,Russian Federation,Russian Federation
+RWA,Rwanda,Rwanda
+SAU,Saudi Arabia,Saudi Arabia
+SDN,Sudan,Sudan
+SEN,Senegal,Senegal
+SGP,Singapore,Singapore
+SLB,Solomon Islands,Solomon Islands
+SLE,Sierra Leone,Sierra Leone
+SLV,El Salvador,El Salvador
+SOM,Somalia,Somalia
+SRB,Serbia,Serbia
+SSD,South Sudan,South Sudan
+STP,Sao Tome and Principe,Sao Tome & Principe
+SUR,Suriname,Suriname
+SVK,Slovakia,Slovakia
+SVN,Slovenia,Slovenia
+SWE,Sweden,Sweden
+SWZ,Eswatini,Eswatini
+SYC,Seychelles,Seychelles
+SYR,Syria,Syria
+TCD,Chad,Chad
+TGO,Togo,Togo
+THA,Thailand,Thailand
+TJK,Tajikistan,Tajikistan
+TKM,Turkmenistan,Turkmenistan
+TLS,Timor-Leste,Timor-Leste
+TON,Tonga,Tonga
+TTO,Trinidad and Tobago,Trinidad & Tobago
+TUN,Tunisia,Tunisia
+TUR,Turkiye,Turkiye
+TUV,Tuvalu,Tuvalu
+TWN,Taiwan,Taiwan
+TZA,Tanzania,Tanzania
+UGA,Uganda,Uganda
+UKR,Ukraine,Ukraine
+URY,Uruguay,Uruguay
+USA,United States of America,United States
+UZB,Uzbekistan,Uzbekistan
+VCT,Saint Vincent and the Grenadines,St. Vincent & Grenadines
+VEN,Venezuela,Venezuela
+VNM,Viet Nam,Viet Nam
+VUT,Vanuatu,Vanuatu
+WSM,Samoa,Samoa
+YEM,Yemen,Yemen
+ZAF,South Africa,South Africa
+ZMB,Zambia,Zambia
+ZWE,Zimbabwe,Zimbabwe

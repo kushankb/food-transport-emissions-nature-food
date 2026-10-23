@@ -1,110 +1,91 @@
 # Data
 
-This directory contains metadata and small lookup files committed to the repository. Large raw data files must be downloaded separately (see below).
+## `processed/` — derived results, shipped with this repository
 
-## Committed files
+These are pipeline outputs, sufficient to regenerate every figure **without**
+the restricted raw inputs below.
 
-| File | Description |
-|------|-------------|
-| `Kastner_2010_2020/metadata_level1_tracing.xlsx` | Item code and country code metadata from the Kastner trade dataset |
+All tables report the **Gravity** specification (inverse-cost distance decay),
+the primary model behind every main-text result, for both reporting periods
+(`2017`, `2019-2023 average`) and all three scenarios (`low`, `mid`, `high`).
+`SD10` is the one exception.
 
-## Required external data (not committed — too large)
+| file | contents |
+|---|---|
+| `SD1_national_totals.csv` | global totals by scenario |
+| `SD2_national_by_route_type.csv` | domestic vs international |
+| `SD3_country_emissions.csv` | per country, consumer basis (country of final use) |
+| `SD4_commodity_emissions.csv` | the 59 transport commodities |
+| `SD5_modal_split.csv` | by route type and mode |
+| `SD6_country_modal_split.csv` | per country per mode, 2019–2023 mid |
+| `SD7_commodity_classification.csv` | 208 source item codes → 59 commodities |
+| `SD8_country_archetypes.csv` | cluster assignment and indicators, 190 countries |
+| `SD9_excluded_countries.csv` | the nine excluded states, with the reason |
+| `SD10_model_sensitivity.csv` | **all three allocation models**, for the global totals and the 15 largest consuming countries — the scope of the supplementary sensitivity figure |
 
-All large raw data files must be obtained from their original sources and placed at paths matching your `EXTERNAL_DATA_ROOT` setting in the configuration cell of each notebook.
+`processed/archetype/` holds the clustering step outputs the archetype figures
+read. `processed/reference/` holds small reference tables (country names,
+population, FAO agrifood and transport emissions) and the primary-model files
+the publication notebook reads.
 
-### Source links and citations
+### Units and conventions
 
-- **Transport costs / route modeling context:** [Nature Food (2024)](https://www.nature.com/articles/s43016-024-01087-7)
-- **Kastner trade-data basis:**
-  Kastner, T. *Tracing distant environmental impacts of agricultural products from a consumer perspective.* Ecological Economics 9 (2011).
-- **Transport emission factor framework:** [IEA MoMo (Mobility Model)](https://www.iea.org/data-and-statistics/data-tools/mobility-model)
-- **BACI reference source:** [CEPII BACI database](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37)
+| column | unit |
+|---|---|
+| `Value_t` | tonnes of food, primary-crop equivalent mass |
+| `TTW_emissions_tCO2`, `WTW_emissions_tCO2` | tonnes CO₂ |
+| `food_miles_tkm` | tonne-kilometres |
+| `*_kgCO2_per_t` | kg CO₂ per tonne |
 
-### 1. GlobalDigitalTwin transport emission factors
+`to_iso3` is the country of final use (consumer basis), `from_iso3` the country
+of production. Main-text country results use the consumer basis.
 
-**Source:** GlobalDigitalTwin project (contact data custodian for access)
+Routes labelled `maritime` or `air` bundle the road/rail hinterland legs at
+both ends into their totals — read them as "sea route including hinterland",
+not pure sea transport.
 
-**Required files:**
-```
-<EXTERNAL_DATA_ROOT>/GlobalDigitalTwin/Transport_emissions_data/Bilateral_emission_factors_merged/
-    transport_statistics_air_<commodity>.csv        (one file per commodity)
-    transport_statistics_maritime_<commodity>.csv
-    transport_statistics_land_<commodity>.csv
-    transport_statistics_domestic_<commodity>.csv
-    ...  (~332 files total, covering 83 commodities × 4 modes)
-```
+`low`/`mid`/`high` bound a plausible range combining transport emission-factor
+uncertainty with within-region distance uncertainty. It is a
+correlated-scenario range, not a statistical confidence interval.
 
-**Key columns in each file:**
-- `from_iso3`, `to_iso3` — ISO3 country codes
-- `commodity_name` — transport commodity name
-- `mode` — transport mode (`air`, `maritime`, `land`, `domestic`)
-- `WTW_kgCO2_t` — well-to-wheel emission factor (kg CO₂ per tonne shipped)
-- `TTW_kgCO2_t` — tank-to-wheel emission factor
-- `WTT_kgCO2_t` — well-to-tank emission factor
-- `distance_km` — route distance
-- `transport_USD_t` — transport cost per tonne
+---
 
-### 2. BACI mode-split predictions
+## Raw inputs — **not redistributable**
 
-**Source:** Machine-learning predictions of transport mode shares from BACI bilateral trade flows (contact data custodian)
+Required only to re-run the pipeline from scratch. Set locations in
+`scripts/config.py` once obtained.
 
-**Required files:**
-```
-<EXTERNAL_DATA_ROOT>/GlobalDigitalTwin/Transport_emissions_data/Modal_split_bilateral/
-    baci_mode_prediction_2015_HS6.csv
-    baci_mode_prediction_2020_HS6.csv
-    baci_mode_prediction_2022_HS6.csv
-```
+**1. Physical trade flows (Kastner)** — `KASTNER_RDS`
+Country-to-country physical food flows in primary-crop equivalents, 2010–2024,
+following the physical-trade-flow approach of Kastner et al. Request from the
+dataset authors. The accompanying item-code metadata
+(`Kastner_2010_2020/metadata_level1_tracing.xlsx`) *is* included here, since it
+is needed to interpret `kastner_item_classification.csv`.
 
-**Key columns:**
-- `iso3_O`, `iso3_D` — origin and destination ISO3
-- `hs6` — 6-digit HS product code
-- `share_air_predict`, `share_sea_predict`, `share_land_predict` — predicted mode shares (sum to 1)
-- `q` — trade quantity (used to select dominant HS6 per FAO item)
+**2. Routed multimodal transport surfaces** — `TRANSPORT_COST_DIR`, `SUPPLY_DIR`
+Per-origin–destination road, rail, inland-waterway, maritime and air routing
+with distance, cost and emission factors, plus the subnational
+supply-allocation weights. Produced by the multimodal food transport model of
+Verschuur et al.; request from those authors.
 
-### 3. HS6 → FAO Item Code concordance
+**3. BACI bilateral mode-share predictions** — `BACI_DIR`
+HS6-level predicted modal shares used to split international flows across land,
+maritime and air. Request from the dataset authors.
 
-**Source:** FAO (freely available)
+**For the two map figures only:** GAUL 2024 level-1 administrative boundaries,
+freely available from FAO (https://data.apps.fao.org/catalog/). Place at
+`data/raw/GAUL_2024_L1`, or point `config.py` elsewhere. Unlike the three
+datasets above this one is openly downloadable; the other eight figure scripts
+do not need it.
 
-**Required file:**
-```
-<EXTERNAL_DATA_ROOT>/FAO_concordance/FAO_Item_Code_HS12_key.csv
-```
+---
 
-**Key columns:**
-- `Item Code` — FAO item code (integer)
-- `Item Name` — commodity name
-- `HS12` — comma-separated list of HS12 codes that map to this FAO item
+## `kastner_item_classification.csv` and `trade_to_transport_lookup.csv`
 
-### 4. Kastner trade data (2010–2024)
+The classification table carries all 208 source item codes with the transport
+commodity each maps to, an `is_food` flag, and the tonnage each carries. The
+lookup is the 188 food items actually used, generated from the classification
+by `scripts/build_kastner_item_classification.py` — do not edit it by hand.
 
-**Source:** Kastner et al. bilateral food trade dataset
-
-**Required file:**
-```
-data/Kastner_2010_2020/production_consumption_data_2010-2024.rds
-```
-
-**Key columns:**
-- `Consumer_Country_Code`, `Producer_Country_Code` — numeric country codes
-- `Item_Code` — FAO/Kastner item code
-- `Year` — year (2010–2024)
-- `Value` — trade flow in tonnes
-
-## Data structure diagram
-
-```
-BACI predictions          HS6–FAO concordance
-  (HS6 level)    ──────►  (HS6 → FAO Item Code)
-       │                          │
-       └──────────────────────────►  df_baci_fao
-                                      (mode shares at FAO item level)
-                                              │
-Trade data                                    │
-  (Kastner 2010–2024)  ───────────────────────►  df_trade_with_splits
-                                                     │
-Transport EFs                                        │
-  (bilateral, by mode)  ─────────────────────────────►  df_emissions_ts
-                                                              │
-                                                     OUTPUTS (CSV)
-```
+The mapping is mass-preserving: items sharing a transport commodity share a
+per-tonne emission rate, but no tonnage is created, lost or duplicated.

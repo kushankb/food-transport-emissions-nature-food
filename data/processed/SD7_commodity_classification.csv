@@ -1,0 +1,209 @@
+Item_Code,Item_Name,Transport_Commodity,is_food,non_food_reason,corrected,Transport_Commodity_orig,tonnage_t_2019_2023,Mt_per_year
+15,Wheat,Wheat and products,True,,False,Wheat and products,3926396455.197423,785.2792910394847
+27,Rice,Rice and products,True,,False,Rice and products,3901156023.5232606,780.2312047046521
+44,Barley,Barley and products,True,,False,Barley and products,762352850.8731034,152.4705701746207
+56,Maize (corn),Maize and products,True,,False,Maize and products,5903219433.463595,1180.643886692719
+71,Rye,Rye and products,True,,False,Rye and products,68566617.98387142,13.713323596774282
+75,Oats,Oats,True,,False,Oats,116015527.5780058,23.20310551560116
+79,Millet,Millet and products,True,,False,Millet and products,154054032.68726858,30.810806537453715
+83,Sorghum,Sorghum and products,True,,False,Sorghum and products,294587863.90236837,58.91757278047368
+89,Buckwheat,"Cereals, Other",True,,False,"Cereals, Other",9986971.01581589,1.997394203163178
+92,Quinoa,"Cereals, Other",True,,False,"Cereals, Other",776977.2081689483,0.1553954416337896
+94,Fonio,"Cereals, Other",True,,False,"Cereals, Other",3311508.251165355,0.662301650233071
+97,Triticale,"Cereals, Other",True,,False,"Cereals, Other",71165284.82,14.233056964
+101,Canary seed,"Cereals, Other",True,,False,"Cereals, Other",1329843.7550597717,0.2659687510119543
+103,Mixed grain,"Cereals, Other",True,,False,"Cereals, Other",14230877.090081166,2.8461754180162333
+108,Cereals n.e.c.,"Cereals, Other",True,,False,"Cereals, Other",39989158.908871,7.997831781774201
+116,Potatoes,Potatoes and products,True,,False,Potatoes and products,1878872806.1223636,375.7745612244727
+122,Sweet potatoes,Sweet potatoes,True,,False,Sweet potatoes,453757603.8811428,90.75152077622856
+125,"Cassava, fresh",Cassava and products,True,,False,Cassava and products,1620391305.440763,324.0782610881526
+135,Yautia,"Roots, Other",True,,False,"Roots, Other",1979847.621775279,0.3959695243550558
+136,Taro,"Roots, Other",True,,False,"Roots, Other",87335924.10049313,17.467184820098627
+137,Yams,Yams,True,,False,Yams,424371891.4000219,84.87437828000438
+149,"Edible roots and tubers with high starch or inulin content, n.e.c., fresh","Roots, Other",True,,False,"Roots, Other",45205168.75302065,9.04103375060413
+176,"Beans, dry",Beans,True,,False,Beans,146763030.82529223,29.352606165058443
+181,"Broad beans and horse beans, dry","Pulses, Other and products",True,,False,"Pulses, Other and products",29833627.920028284,5.966725584005657
+187,"Peas, dry",Peas,True,,False,Peas,70232870.83934066,14.046574167868132
+191,"Chick peas, dry","Pulses, Other and products",True,,False,"Pulses, Other and products",81081959.38024375,16.21639187604875
+195,"Cow peas, dry","Pulses, Other and products",True,,False,"Pulses, Other and products",47716713.29207584,9.543342658415169
+197,"Pigeon peas, dry","Pulses, Other and products",True,,False,"Pulses, Other and products",26468928.889157917,5.293785777831584
+201,"Lentils, dry","Pulses, Other and products",True,,False,"Pulses, Other and products",34229328.92011506,6.845865784023012
+203,"Bambara beans, dry","Pulses, Other and products",True,,False,"Pulses, Other and products",1267239.6506597677,0.2534479301319535
+205,Vetches,"Pulses, Other and products",True,,False,"Pulses, Other and products",3345601.41,0.669120282
+210,Lupins,"Pulses, Other and products",True,,False,"Pulses, Other and products",7469708.165089398,1.4939416330178796
+211,Other pulses n.e.c.,"Pulses, Other and products",True,,False,"Pulses, Other and products",20681734.01518049,4.136346803036099
+216,"Brazil nuts, in shell",Nuts and products,True,,False,Nuts and products,391663.9754488271,0.0783327950897654
+217,"Cashew nuts, in shell",Nuts and products,True,,False,Nuts and products,23283282.403793372,4.6566564807586746
+220,"Chestnuts, in shell",Nuts and products,True,,False,Nuts and products,10484660.551413722,2.0969321102827445
+221,"Almonds, in shell",Nuts and products,True,,False,Nuts and products,18958924.07950329,3.791784815900658
+222,"Walnuts, in shell",Nuts and products,True,,False,Nuts and products,19245845.667566493,3.8491691335132985
+223,"Pistachios, in shell",Nuts and products,True,,False,Nuts and products,5575178.807244699,1.11503576144894
+224,Kola nuts,Nuts and products,True,,False,Nuts and products,1564171.6713287304,0.3128343342657461
+225,"Hazelnuts, in shell",Nuts and products,True,,False,Nuts and products,5599034.443901681,1.1198068887803363
+226,Areca nuts,Nuts and products,True,,False,Nuts and products,11838126.242554136,2.3676252485108273
+234,"Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",Nuts and products,True,,False,Nuts and products,7105824.3693804685,1.4211648738760938
+236,Soya beans,Soyabeans,True,,False,Soyabeans,1797617846.5917594,359.52356931835186
+242,"Groundnuts, excluding shelled",Groundnuts,True,,False,Groundnuts,272522687.1577539,54.50453743155077
+249,"Coconuts, in shell",Coconuts - Incl Copra,True,,False,Coconuts - Incl Copra,318402314.7056325,63.68046294112651
+254,Oil palm fruit,Palm Oil,True,,False,Palm Oil,2017897357.0153575,403.5794714030716
+260,Olives,Olives (including preserved),True,,True,Rape and Mustardseed,110467849.54841769,22.093569909683534
+263,Karite nuts (sheanuts),"Oilcrops, Other",True,,False,"Oilcrops, Other",4376292.6860345565,0.8752585372069113
+265,Castor oil seeds,"Oilcrops, Other",True,,False,"Oilcrops, Other",10310515.639740178,2.0621031279480357
+267,Sunflower seed,Sunflower seed,True,,False,Sunflower seed,276854281.2181999,55.37085624363998
+270,Rape or colza seed,Rape and Mustardseed,True,,False,Rape and Mustardseed,406305672.3892099,81.26113447784198
+275,Tung nuts,"Oilcrops, Other",True,,False,"Oilcrops, Other",2130966.595704616,0.4261933191409232
+277,Jojoba seeds,"Oilcrops, Other",True,,False,"Oilcrops, Other",2045.4285316784196,0.0004090857063356
+280,Safflower seed,"Oilcrops, Other",True,,False,"Oilcrops, Other",4355053.931252922,0.8710107862505844
+289,Sesame seed,Sesame seed,True,,False,Sesame seed,33111197.89561207,6.622239579122413
+292,Mustard seed,Rape and Mustardseed,True,,False,Rape and Mustardseed,4184731.526537871,0.8369463053075743
+296,Poppy seed,"Oilcrops, Other",True,,False,"Oilcrops, Other",249496.72599137548,0.049899345198275
+299,Melonseed,"Oilcrops, Other",True,,False,"Oilcrops, Other",4858909.312756425,0.971781862551285
+305,Tallowtree seeds,"Oilcrops, Other",True,,False,"Oilcrops, Other",5161604.17,1.032320834
+310,Kapok fruit,"Oilcrops, Other",True,,False,"Oilcrops, Other",1441712.37,0.2883424739999999
+311,Kapokseed in shell,"Oilcrops, Other",True,,False,"Oilcrops, Other",927678.02,0.185535604
+328,"Seed cotton, unginned","Oilcrops, Other",True,,False,"Oilcrops, Other",377098974.7786991,75.41979495573982
+333,Linseed,"Oilcrops, Other",True,,False,"Oilcrops, Other",17152734.564110514,3.430546912822103
+336,Hempseed,"Oilcrops, Other",True,,False,"Oilcrops, Other",247494.99478071585,0.0494989989561431
+339,"Other oil seeds, n.e.c.","Oilcrops Oil, Other",True,,False,"Oilcrops Oil, Other",14381047.44222262,2.876209488444524
+358,Cabbages,"Vegetables, other",True,,False,"Vegetables, other",374377646.9090485,74.87552938180968
+366,Artichokes,"Vegetables, other",True,,False,"Vegetables, other",7972002.485121974,1.5944004970243948
+367,Asparagus,"Vegetables, other",True,,False,"Vegetables, other",44064988.723935425,8.812997744787086
+372,Lettuce and chicory,"Vegetables, other",True,,False,"Vegetables, other",140217401.83500364,28.04348036700073
+373,Spinach,"Vegetables, other",True,,False,"Vegetables, other",161127906.5252447,32.22558130504895
+388,Tomatoes,Tomatoes and products,True,,False,Tomatoes and products,919866014.4460424,183.9732028892085
+393,Cauliflowers and broccoli,"Vegetables, other",True,,False,"Vegetables, other",131630261.79887542,26.326052359775083
+394,"Pumpkins, squash and gourds","Vegetables, other",True,,False,"Vegetables, other",158079866.36980644,31.615973273961288
+397,Cucumbers and gherkins,"Vegetables, other",True,,False,"Vegetables, other",440814298.4795038,88.16285969590078
+399,Eggplants (aubergines),"Vegetables, other",True,,False,"Vegetables, other",285032664.8233167,57.006532964663336
+401,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)","Vegetables, other",True,,False,"Vegetables, other",214408161.4651337,42.88163229302674
+402,"Onions and shallots, green",Onions,True,,False,Onions,27389648.690628435,5.477929738125686
+403,"Onions and shallots, dry (excluding dehydrated)",Onions,True,,False,Onions,538054157.3412644,107.61083146825288
+406,Green garlic,"Vegetables, other",True,,False,"Vegetables, other",146520448.4190824,29.30408968381648
+407,Leeks and other alliaceous vegetables,Onions,True,,False,Onions,10928869.34932206,2.185773869864412
+414,"Other beans, green","Vegetables, other",True,,False,"Vegetables, other",128722872.31231852,25.74457446246371
+417,"Peas, green","Vegetables, other",True,,False,"Vegetables, other",105824355.38495924,21.16487107699185
+420,"Broad beans and horse beans, green","Vegetables, other",True,,False,"Vegetables, other",8275164.514979549,1.65503290299591
+423,String beans,"Vegetables, other",True,,False,"Vegetables, other",6697481.4957831325,1.3394962991566266
+426,Carrots and turnips,"Vegetables, other",True,,False,"Vegetables, other",219565920.2320814,43.91318404641628
+430,Okra,"Vegetables, other",True,,False,"Vegetables, other",59014223.98189629,11.802844796379258
+446,Green corn (maize),"Vegetables, other",True,,False,"Vegetables, other",50957829.27071091,10.191565854142182
+449,Mushrooms and truffles,"Vegetables, other",True,,False,"Vegetables, other",227680395.13335153,45.53607902667031
+459,Chicory roots,"Vegetables, other",True,,False,"Vegetables, other",156044.5493540991,0.0312089098708198
+461,Locust beans (carobs),"Vegetables, other",True,,False,"Vegetables, other",342019.6421771631,0.0684039284354326
+463,"Other vegetables, fresh n.e.c.","Vegetables, other",True,,False,"Vegetables, other",1423795132.1023293,284.75902642046583
+486,Bananas,Bananas,True,,False,Bananas,654113782.5885308,130.82275651770615
+489,Plantains and cooking bananas,Plantains,True,,False,Plantains,212699094.5805649,42.53981891611297
+490,Oranges,"Oranges, Mandarines",True,,False,"Oranges, Mandarines",342882869.4774279,68.57657389548558
+495,"Tangerines, mandarins, clementines","Oranges, Mandarines",True,,False,"Oranges, Mandarines",249850045.5248625,49.970009104972505
+497,Lemons and limes,"Lemons, Limes and products",True,,False,"Lemons, Limes and products",107117610.02419452,21.4235220048389
+507,Pomelos and grapefruits,Grapefruit and products,True,,False,Grapefruit and products,48800823.51294539,9.760164702589078
+512,"Other citrus fruit, n.e.c.","Citrus, Other",True,,False,"Citrus, Other",67161707.53031975,13.432341506063947
+515,Apples,Apples and products,True,,False,Apples and products,468485258.0375489,93.69705160750978
+521,Pears,"Fruits, other",True,,False,"Fruits, other",127803655.69,25.560731138
+523,Quinces,"Fruits, other",True,,False,"Fruits, other",3495206.683986188,0.6990413367972376
+526,Apricots,"Fruits, other",True,,False,"Fruits, other",19503875.69452971,3.9007751389059417
+530,Sour cherries,"Fruits, other",True,,False,"Fruits, other",7564621.886995645,1.5129243773991292
+531,Cherries,"Fruits, other",True,,False,"Fruits, other",14476770.050822604,2.895354010164521
+534,Peaches and nectarines,"Fruits, other",True,,False,"Fruits, other",128182957.6,25.636591519999996
+536,Plums and sloes,"Fruits, other",True,,False,"Fruits, other",63435970.919412814,12.687194183882564
+541,Other stone fruits,"Fruits, other",True,,False,"Fruits, other",3163564.6072102636,0.6327129214420527
+542,Other pome fruits,"Fruits, other",True,,False,"Fruits, other",650009.45,0.13000189
+544,Strawberries,"Fruits, other",True,,False,"Fruits, other",49099725.01305035,9.81994500261007
+547,Raspberries,"Fruits, other",True,,False,"Fruits, other",5244572.140931923,1.0489144281863845
+549,Gooseberries,"Fruits, other",True,,False,"Fruits, other",448627.17,0.0897254339999999
+550,Currants,"Fruits, other",True,,False,"Fruits, other",3597883.0892774942,0.7195766178554989
+552,Blueberries,"Fruits, other",True,,False,"Fruits, other",5917604.133262959,1.1835208266525918
+554,Cranberries,"Fruits, other",True,,False,"Fruits, other",2688927.024710266,0.5377854049420532
+558,Other berries and fruits of the genus vaccinium n.e.c.,"Fruits, other",True,,False,"Fruits, other",5697062.0044542095,1.139412400890842
+560,Grapes,Grapes and products (excl wine),True,,False,Grapes and products (excl wine),386053299.86813486,77.21065997362697
+567,Watermelons,"Fruits, other",True,,False,"Fruits, other",517245194.286025,103.449038857205
+568,Cantaloupes and other melons,"Fruits, other",True,,False,"Fruits, other",140499199.5161941,28.099839903238824
+569,Figs,"Fruits, other",True,,False,"Fruits, other",6834624.264415274,1.3669248528830549
+571,"Mangoes, guavas and mangosteens","Fruits, other",True,,False,"Fruits, other",290110461.02449983,58.02209220489997
+572,Avocados,"Fruits, other",True,,False,"Fruits, other",44724714.88375227,8.944942976750454
+574,Pineapples,Pineapples and products,True,,False,Pineapples and products,144034217.5639713,28.806843512794263
+577,Dates,Dates,True,,False,Dates,47589693.88053709,9.517938776107416
+587,Persimmons,"Fruits, other",True,,False,"Fruits, other",23657614.585912023,4.731522917182405
+591,Cashewapple,"Fruits, other",True,,False,"Fruits, other",6592955.45,1.31859109
+592,Kiwi fruit,"Fruits, other",True,,False,"Fruits, other",21895790.110784356,4.3791580221568704
+600,Papayas,"Fruits, other",True,,False,"Fruits, other",70744332.22394957,14.148866444789912
+603,"Other tropical fruits, n.e.c.","Fruits, other",True,,False,"Fruits, other",117197642.73690808,23.439528547381617
+619,"Other fruits, n.e.c.","Fruits, other",True,,False,"Fruits, other",193784413.1625508,38.756882632510155
+656,"Coffee, green",Coffee and products,True,,False,Coffee and products,54767549.636046246,10.95350992720925
+661,Cocoa beans,Cocoa Beans and products,True,,False,Cocoa Beans and products,28950864.001304273,5.790172800260854
+667,Tea leaves,Tea (including mate),True,,False,Tea (including mate),149663805.8846295,29.932761176925897
+671,Maté leaves,Tea (including mate),True,,True,Pepper,7772412.314160335,1.554482462832067
+677,Hop cones,"Spices, Other",True,,False,"Spices, Other",841724.0674134594,0.1683448134826918
+687,"Pepper (Piper spp.), raw",Pepper,True,,True,"Spices, Other",4586689.052051398,0.9173378104102796
+689,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",Pimento,True,,True,"Spices, Other",22874312.23425422,4.574862446850844
+692,"Vanilla, raw","Spices, Other",True,,True,Cloves,38262.50984496164,0.0076525019689923
+693,"Cinnamon and cinnamon-tree flowers, raw","Spices, Other",True,,False,"Spices, Other",1187391.1875925548,0.237478237518511
+698,"Cloves (whole stems), raw",Cloves,True,,True,"Spices, Other",1006301.202652544,0.2012602405305087
+702,"Nutmeg, mace, cardamoms, raw","Spices, Other",True,,False,"Spices, Other",915698.0853342104,0.1831396170668421
+711,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw","Spices, Other",True,,False,"Spices, Other",11069783.32450696,2.213956664901392
+720,"Ginger, raw","Spices, Other",True,,False,"Spices, Other",23389940.47055849,4.677988094111698
+723,"Other stimulant, spice and aromatic crops, n.e.c.","Spices, Other",True,,False,"Spices, Other",15979614.723299889,3.1959229446599777
+748,"Peppermint, spearmint","Spices, Other",True,,False,"Spices, Other",256560.9701434526,0.0513121940286905
+754,"Pyrethrum, dried flowers","Spices, Other",False,pyrethrum,False,"Spices, Other",41520.23128842388,0.0083040462576847
+771,"Flax, raw or retted",Sugar cane,False,flax fibre,False,Sugar cane,4673442.102627012,0.9346884205254024
+777,"True hemp, raw or retted",Sugar beet,False,hemp fibre,False,Sugar beet,1510137.177736557,0.3020274355473114
+780,"Jute, raw or retted",Sugar (Raw Equivalent),False,jute fibre,False,Sugar (Raw Equivalent),17999583.062703576,3.599916612540715
+782,"Kenaf, and other textile bast fibres, raw or retted",Sugar (Raw Equivalent),False,kenaf/bast fibre,False,Sugar (Raw Equivalent),1138945.03,0.227789006
+788,"Ramie, raw or retted",Sugar (Raw Equivalent),False,ramie fibre,False,Sugar (Raw Equivalent),291771.07,0.058354214
+789,"Sisal, raw",Sugar (Raw Equivalent),False,sisal fibre,False,Sugar (Raw Equivalent),1130381.2461462594,0.2260762492292519
+800,"Agave fibres, raw, n.e.c.","Spices, Other",False,agave fibre,False,"Spices, Other",199623.42,0.039924684
+809,"Abaca, manila hemp, raw","Spices, Other",False,abaca fibre,False,"Spices, Other",703134.8821831598,0.1406269764366319
+813,"Coir, raw","Spices, Other",False,coir fibre,False,"Spices, Other",8730686.550094714,1.746137310018943
+821,"Other fibre crops, raw, n.e.c.","Spices, Other",False,other fibre crops,False,"Spices, Other",6961684.333102112,1.3923368666204223
+826,Unmanufactured tobacco,"Spices, Other",False,tobacco,False,"Spices, Other",30644854.574440435,6.128970914888087
+836,Natural rubber in primary forms,"Spices, Other",False,natural rubber,False,"Spices, Other",75943745.8405695,15.188749168113898
+867,"Meat of cattle with the bone, fresh or chilled",Bovine Meat,True,,False,Bovine Meat,331334713.6882498,66.26694273764997
+868,"Edible offal of cattle, fresh, chilled or frozen",Bovine Meat,True,,False,Bovine Meat,42521041.216267355,8.504208243253471
+869,"Cattle fat, unrendered","Offals, Edible",True,,False,"Offals, Edible",18230145.87146583,3.646029174293166
+882,Raw milk of cattle,Milk - Excluding Butter,True,,False,Milk - Excluding Butter,3790461217.0423074,758.0922434084615
+919,Raw hides and skins of cattle,Milk - Excluding Butter,False,cattle hides,False,Milk - Excluding Butter,40983681.48353419,8.196736296706836
+947,"Meat of buffalo, fresh or chilled",Bovine Meat,True,,True,"Offals, Edible",33917694.03667217,6.783538807334433
+948,"Edible offal of buffalo, fresh, chilled or frozen","Offals, Edible",True,,True,Milk - Excluding Butter,5783641.649999999,1.15672833
+949,"Buffalo fat, unrendered","Fats, Animals, Raw",True,,True,Milk - Excluding Butter,2041854.41,0.408370882
+951,Raw milk of buffalo,Milk - Excluding Butter,True,,False,Milk - Excluding Butter,718370453.08,143.674090616
+955,"Cheese from milk of buffalo, fresh or processed",Milk - Excluding Butter,True,,False,Milk - Excluding Butter,3181328.88,0.6362657759999999
+957,Raw hides and skins of buffaloes,"Butter, Ghee",False,buffalo hides,False,"Butter, Ghee",6916440.9799999995,1.383288196
+977,"Meat of sheep, fresh or chilled",Mutton & Goat Meat,True,,False,Mutton & Goat Meat,54286810.504063666,10.857362100812733
+978,"Edible offal of sheep, fresh, chilled or frozen","Offals, Edible",True,,False,"Offals, Edible",9122903.80250849,1.8245807605016984
+979,"Sheep fat, unrendered","Fats, Animals, Raw",True,,False,"Fats, Animals, Raw",2769700.92,0.553940184
+982,Raw milk of sheep,Milk - Excluding Butter,True,,False,Milk - Excluding Butter,50373340.84107227,10.074668168214457
+987,"Shorn wool, greasy, including fleece-washed shorn wool",Milk - Excluding Butter,False,wool,False,Milk - Excluding Butter,8970106.81735456,1.794021363470912
+995,Raw hides and skins of sheep or lambs,Milk - Excluding Butter,False,sheep skins,False,Milk - Excluding Butter,10531094.151129808,2.106218830225962
+1017,"Meat of goat, fresh or chilled",Mutton & Goat Meat,True,,False,Mutton & Goat Meat,35609112.139535,7.121822427907
+1018,"Edible offal of goat, fresh, chilled or frozen","Offals, Edible",True,,False,"Offals, Edible",6821482.699999999,1.3642965399999998
+1019,"Goat fat, unrendered","Fats, Animals, Raw",True,,False,"Fats, Animals, Raw",1416933.73,0.283386746
+1020,Raw milk of goats,Milk - Excluding Butter,True,,False,Milk - Excluding Butter,98991269.78823172,19.798253957646345
+1025,Raw hides and skins of goats or kids,Milk - Excluding Butter,False,goat skins,False,Milk - Excluding Butter,6969801.28,1.3939602560000002
+1035,"Meat of pig with the bone, fresh or chilled",Pigmeat,True,,False,Pigmeat,586314620.0900297,117.26292401800596
+1036,"Edible offal of pigs, fresh, chilled or frozen",Pigmeat,True,,False,Pigmeat,36123016.59054617,7.224603318109234
+1037,Fat of pigs,"Fats, Animals, Raw",True,,True,"Offals, Edible",46040391.05492583,9.208078210985166
+1058,"Meat of chickens, fresh or chilled",Poultry Meat,True,,False,Poultry Meat,602400424.12,120.480084824
+1062,"Hen eggs in shell, fresh",Eggs,True,,False,Eggs,428371202.8160269,85.67424056320539
+1069,"Meat of ducks, fresh or chilled",Poultry Meat,True,,False,Poultry Meat,32032569.52819682,6.406513905639363
+1073,"Meat of geese, fresh or chilled",Poultry Meat,True,,False,Poultry Meat,22925230.31677309,4.585046063354619
+1080,"Meat of turkeys, fresh or chilled",Poultry Meat,True,,False,Poultry Meat,27128684.277189836,5.425736855437967
+1089,"Meat of pigeons and other birds n.e.c., fresh, chilled or frozen",Poultry Meat,True,,False,Poultry Meat,87866.84866615414,0.0175733697332308
+1091,"Eggs from other birds in shell, fresh, n.e.c.",Eggs,True,,False,Eggs,30965230.169723775,6.193046033944755
+1097,"Horse meat, fresh or chilled",Bovine Meat,True,,False,Bovine Meat,3953750.500516736,0.7907501001033472
+1098,"Edible offals of horses and other equines, fresh, chilled or frozen","Offals, Edible",True,,False,"Offals, Edible",520748.8725410518,0.1041497745082103
+1108,"Meat of asses, fresh or chilled",Bovine Meat,True,,False,Bovine Meat,509747.81,0.101949562
+1111,"Meat of mules, fresh or chilled",Mutton & Goat Meat,True,,False,Mutton & Goat Meat,63875.62,0.012775124
+1127,"Meat of camels, fresh or chilled",Poultry Meat,True,,False,Poultry Meat,2966203.12,0.5932406240000001
+1128,"Edible offals of camels and other camelids, fresh, chilled or frozen","Offals, Edible",True,,False,"Offals, Edible",429641.57,0.085928314
+1129,Fat of camels,"Fats, Animals, Raw",True,,True,Poultry Meat,132759.14,0.026551828
+1130,Raw milk of camel,Milk - Excluding Butter,True,,True,Poultry Meat,20127601.32,4.025520264
+1141,"Meat of rabbits and hares, fresh or chilled",Poultry Meat,True,,False,Poultry Meat,4208962.856591025,0.8417925713182051
+1151,"Meat of other domestic rodents, fresh or chilled",Poultry Meat,True,,False,Poultry Meat,92248.45,0.0184496899999999
+1158,"Meat of other domestic camelids, fresh or chilled",Poultry Meat,True,,False,Poultry Meat,163754.0,0.0327508
+1163,"Game meat, fresh, chilled or frozen",Poultry Meat,True,,False,Poultry Meat,10208148.16598706,2.041629633197412
+1166,"Other meat of mammals, fresh or chilled",Poultry Meat,True,,False,Poultry Meat,12319455.787624365,2.4638911575248725
+1176,"Snails, fresh, chilled, frozen, dried, salted or in brine, except sea snails","Marine Fish, Other",True,,True,"Spices, Other",94504.8,0.01890096
+1182,Natural honey,Sugar (Raw Equivalent),True,,True,"Spices, Other",9612517.197349064,1.9225034394698128
+1183,Beeswax,"Spices, Other",False,beeswax,False,"Spices, Other",390300.4445285105,0.0780600889057021
+1185,Silk-worm cocoons suitable for reeling,"Spices, Other",False,silk cocoons,False,"Spices, Other",2257281.0924415146,0.451456218488303
+2545,Sugar aggregate (refined sugar equivalents),Sugar (Raw Equivalent),True,,True,"Marine Fish, Other",2008708580.1631088,401.7417160326217

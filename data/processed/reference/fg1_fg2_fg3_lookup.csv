@@ -1,0 +1,84 @@
+﻿foodgroup1_code,foodgroup1,foodgroup2,foodgroup2_code,foodgroup3
+2655,Wine,Alcoholic Beverages,2924,Other
+2737,"Fats, Animals, Raw",Animal Fats,2946,Meat and Fish
+2740,"Butter, Ghee",Animal Fats,2946,Meat and Fish
+2743,Cream,Animal Fats,2946,Meat and Fish
+2513,Barley and products,Cereals - Excluding Beer,2905,Grains
+2516,Oats,Cereals - Excluding Beer,2905,Grains
+2520,"Cereals, Other",Cereals - Excluding Beer,2905,Grains
+2511,Wheat and products,Cereals - Excluding Beer,2905,Grains
+2807,Rice and products,Cereals - Excluding Beer,2905,Grains
+2514,Maize and products,Cereals - Excluding Beer,2905,Grains
+2517,Millet and products,Cereals - Excluding Beer,2905,Grains
+2518,Sorghum and products,Cereals - Excluding Beer,2905,Grains
+2515,Rye and products,Cereals - Excluding Beer,2905,Grains
+2744,Eggs,Eggs,2949,Dairy and Eggs
+2611,"Oranges, Mandarines",Fruits - Excluding Wine,2919,Fruits
+2614,"Citrus, Other",Fruits - Excluding Wine,2919,Fruits
+2617,Apples and products,Fruits - Excluding Wine,2919,Fruits
+2620,Grapes and products (excl wine),Fruits - Excluding Wine,2919,Fruits
+2625,"Fruits, other",Fruits - Excluding Wine,2919,Fruits
+2619,Dates,Fruits - Excluding Wine,2919,Fruits
+2615,Bananas,Fruits - Excluding Wine,2919,Fruits
+2616,Plantains,Fruits - Excluding Wine,2919,Fruits
+2612,"Lemons, Limes and products",Fruits - Excluding Wine,2919,Fruits
+2613,Grapefruit and products,Fruits - Excluding Wine,2919,Fruits
+2618,Pineapples and products,Fruits - Excluding Wine,2919,Fruits
+2734,Poultry Meat,Meat,2943,Meat and Fish
+2731,Bovine Meat,Meat,2943,Meat and Fish
+2732,Mutton & Goat Meat,Meat,2943,Meat and Fish
+2733,Pigmeat,Meat,2943,Meat and Fish
+2848,Milk - Excluding Butter,Milk - Excluding Butter,2948,Dairy and Eggs
+2736,"Offals, Edible",Offals,2945,Meat and Fish
+2552,Groundnuts,Oilcrops,2913,Oils and Oilseed
+2570,"Oilcrops, Other",Oilcrops,2913,Oils and Oilseed
+2563,Olives (including preserved),Oilcrops,2913,Oils and Oilseed
+2555,Soyabeans,Oilcrops,2913,Oils and Oilseed
+2557,Sunflower seed,Oilcrops,2913,Oils and Oilseed
+2558,Rape and Mustardseed,Oilcrops,2913,Oils and Oilseed
+2561,Sesame seed,Oilcrops,2913,Oils and Oilseed
+2560,Coconuts - Incl Copra,Oilcrops,2913,Oils and Oilseed
+2546,Beans,Pulses,2911,Pulses
+2549,"Pulses, Other and products",Pulses,2911,Pulses
+2547,Peas,Pulses,2911,Pulses
+2645,"Spices, Other",Spices,2923,Other
+2640,Pepper,Spices,2923,Other
+2641,Pimento,Spices,2923,Other
+2642,Cloves,Spices,2923,Other
+2531,Potatoes and products,Starchy Roots,2907,Starchy Roots
+2535,Yams,Starchy Roots,2907,Starchy Roots
+2532,Cassava and products,Starchy Roots,2907,Starchy Roots
+2533,Sweet potatoes,Starchy Roots,2907,Starchy Roots
+2534,"Roots, Other",Starchy Roots,2907,Starchy Roots
+2630,Coffee and products,Stimulants,2922,Other
+2633,Cocoa Beans and products,Stimulants,2922,Other
+2635,Tea (including mate),Stimulants,2922,Other
+2536,Sugar cane,Sugar Crops,2908,Other
+2537,Sugar beet,Sugar Crops,2908,Other
+2542,Sugar (Raw Equivalent),Sweetners,2909,Other
+2551,Nuts and products,Treenuts,2912,Treenuts
+2577,Palm Oil,Vegetable Oils,2914,Oils and Oilseed
+2586,"Oilcrops Oil, Other",Vegetable Oils,2914,Oils and Oilseed
+2573,Sunflowerseed Oil,Vegetable Oils,2914,Oils and Oilseed
+2582,Maize Germ Oil,Vegetable Oils,2914,Oils and Oilseed
+2571,Soyabean Oil,Vegetable Oils,2914,Oils and Oilseed
+2572,Groundnut Oil,Vegetable Oils,2914,Oils and Oilseed
+2580,Olive Oil,Vegetable Oils,2914,Oils and Oilseed
+2574,Rape and Mustard Oil,Vegetable Oils,2914,Oils and Oilseed
+2579,Sesameseed Oil,Vegetable Oils,2914,Oils and Oilseed
+2576,Palmkernel Oil,Vegetable Oils,2914,Oils and Oilseed
+2578,Coconut Oil,Vegetable Oils,2914,Oils and Oilseed
+2601,Tomatoes and products,Vegetables,2918,Vegetables
+2602,Onions,Vegetables,2918,Vegetables
+2605,"Vegetables, other",Vegetables,2918,Vegetables
+2761,Freshwater Fish,"Fish, Seafood",2960,Meat and Fish
+2762,Demersal Fish,"Fish, Seafood",2960,Meat and Fish
+2763,Pelagic Fish,"Fish, Seafood",2960,Meat and Fish
+2764,"Marine Fish, Other","Fish, Seafood",2960,Meat and Fish
+2765,Crustaceans,"Fish, Seafood",2960,Meat and Fish
+2766,Cephalopods,"Fish, Seafood",2960,Meat and Fish
+2767,"Molluscs, Other","Fish, Seafood",2960,Meat and Fish
+2769,"Aquatic Animals, Others","Aquatic Products, Other",2961,Meat and Fish
+2775,Aquatic Plants,"Aquatic Products, Other",2961,Meat and Fish
+2781,"Fish, Body Oil","Aquatic Products, Other",2961,Meat and Fish
+2782,"Fish, Liver Oil","Aquatic Products, Other",2961,Meat and Fish

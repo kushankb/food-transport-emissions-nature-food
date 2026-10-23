@@ -1,0 +1,6 @@
+group,dominant_intervention_type,scale
+"Group 2 (large, domestic road-dominant)",DECARBONIZE (mode shift + fleet) and OPTIMIZE,"55 countries, 74.7% of world population, 77.0% of global food-transport emissions"
+"Group 3 (import-dependent trade hubs, Gulf + East Asia)",OPTIMIZE (port/hinterland logistics) and DECARBONIZE (maritime); AVOID only marginally,"17 countries, 2.8% of world population, 4.6% of global food-transport emissions"
+"Group 1 (low-intensity systems, mostly Europe + N. Africa/S. Asia)",OPTIMIZE (marginal) -- limited structural upside,"68 countries, 15.9% of world population, 11.4% of global food-transport emissions"
+"Group 4 (small islands + entrepot economies, maritime/air-dependent)",DECARBONIZE (air-to-sea mode shift) and OPTIMIZE (consolidation/storage),"27 countries, 0.9% of world population, 1.6% of global food-transport emissions"
+Unstable/Mixed (no consistent archetype),CASE-BY-CASE -- no single dominant mechanism,"23 countries, 5.7% of world population, 5.4% of global food-transport emissions"

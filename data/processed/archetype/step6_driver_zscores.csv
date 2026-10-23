@@ -1,0 +1,66 @@
+group,variable,friendly_name,group_mean,global_mean,z_score
+1,transport_emissions_per_tonne_kgCO2,Transport emissions intensity (kg CO2/t),49.03396320031565,74.57975040538632,-0.457241475065516
+1,transport_emissions_percap_tCO2,Transport emissions per capita (t CO2),0.05710588844062692,0.08341070537212059,-0.34019646031723366
+1,transport_share_of_agrifood_pct,Transport share of agrifood emissions (%),2.7954558516916848,4.763281466750967,-0.34329923256016
+1,international_share_emissions,International share of transport emissions,0.8354914717559745,0.7426757384746254,0.350447120705436
+1,import_dependence_mass_pct,"Import dependence, mass basis (%)",32.87906005408483,36.059250763535815,-0.12461213872461246
+1,road_share_emissions,Road share of transport emissions,0.2065469811539701,0.2978038632641905,-0.40211975401637984
+1,maritime_share_emissions,Maritime share of transport emissions,0.5565071366421956,0.4993721907646182,0.26818954883854756
+1,air_share_emissions,Air share of transport emissions,0.1673740570077706,0.1369934220780154,0.28827016000791605
+1,railIWW_share_emissions,Rail/IWW share of transport emissions,0.06957182519606363,0.0658305238931759,0.03591382311895898
+1,road_intensity_kgCO2_per_t,Road-specific emission intensity (kg CO2/t),14.74037295142398,31.882687527453086,-0.3592546892255651
+1,distance_intensity_tkm_per_t,Transport-distance intensity (tkm/t),2532.444727989339,3300.7553359005706,-0.3000653466243177
+1,domestic_distance_intensity_tkm_per_t,Domestic distance intensity (tkm/t),171.32442970315503,259.8891306209648,-0.29165977257718084
+1,international_distance_intensity_tkm_per_t,International distance intensity (tkm/t),7702.208938561743,8760.804603317965,-0.29195401941169413
+2,transport_emissions_per_tonne_kgCO2,Transport emissions intensity (kg CO2/t),52.699303432855956,74.57975040538632,-0.39163591900690103
+2,transport_emissions_percap_tCO2,Transport emissions per capita (t CO2),0.05870991492493496,0.08341070537212059,-0.31945181367560027
+2,transport_share_of_agrifood_pct,Transport share of agrifood emissions (%),2.333369672064095,4.763281466750967,-0.42391299712792574
+2,international_share_emissions,International share of transport emissions,0.4055571973980083,0.7426757384746254,-1.272868487701297
+2,import_dependence_mass_pct,"Import dependence, mass basis (%)",12.704781455139793,36.059250763535815,-0.9151181910722469
+2,road_share_emissions,Road share of transport emissions,0.5728752571230219,0.2978038632641905,1.2120909533360877
+2,maritime_share_emissions,Maritime share of transport emissions,0.2591857297637665,0.4993721907646182,-1.1274273148165457
+2,air_share_emissions,Air share of transport emissions,0.04690881748481898,0.1369934220780154,-0.854778165116506
+2,railIWW_share_emissions,Rail/IWW share of transport emissions,0.1210301956283925,0.0658305238931759,0.5298774641307357
+2,road_intensity_kgCO2_per_t,Road-specific emission intensity (kg CO2/t),36.34277983526055,31.882687527453086,0.09347098776260278
+2,distance_intensity_tkm_per_t,Transport-distance intensity (tkm/t),1580.404847515918,3300.7553359005706,-0.6718865525179594
+2,domestic_distance_intensity_tkm_per_t,Domestic distance intensity (tkm/t),544.6066874809643,259.8891306209648,0.9376270344951741
+2,international_distance_intensity_tkm_per_t,International distance intensity (tkm/t),9321.906099340757,8760.804603317965,0.15474825990289007
+3,transport_emissions_per_tonne_kgCO2,Transport emissions intensity (kg CO2/t),180.5337868528612,74.57975040538632,1.8964606385186096
+3,transport_emissions_percap_tCO2,Transport emissions per capita (t CO2),0.17229842507912874,0.08341070537212059,1.1495722509207178
+3,transport_share_of_agrifood_pct,Transport share of agrifood emissions (%),12.569740714766763,4.763281466750967,1.3618846346683269
+3,international_share_emissions,International share of transport emissions,0.9796050699261727,0.7426757384746254,0.8945811133783652
+3,import_dependence_mass_pct,"Import dependence, mass basis (%)",81.20158395647498,36.059250763535815,1.7688507388798522
+3,road_share_emissions,Road share of transport emissions,0.23068899560259049,0.2978038632641905,-0.29573894539074896
+3,maritime_share_emissions,Maritime share of transport emissions,0.5867904562081054,0.4993721907646182,0.41033845065280916
+3,air_share_emissions,Air share of transport emissions,0.17245360037974225,0.1369934220780154,0.3364679933972136
+3,railIWW_share_emissions,Rail/IWW share of transport emissions,0.0100669478095619,0.0658305238931759,-0.535290543534077
+3,road_intensity_kgCO2_per_t,Road-specific emission intensity (kg CO2/t),143.50650025601897,31.882687527453086,2.33932109775008
+3,distance_intensity_tkm_per_t,Transport-distance intensity (tkm/t),7730.422507342196,3300.7553359005706,1.730015961698869
+3,domestic_distance_intensity_tkm_per_t,Domestic distance intensity (tkm/t),133.80223216570107,259.8891306209648,-0.41522723779705345
+3,international_distance_intensity_tkm_per_t,International distance intensity (tkm/t),9523.941217472733,8760.804603317965,0.21046827346872146
+4,transport_emissions_per_tonne_kgCO2,Transport emissions intensity (kg CO2/t),117.62809911791243,74.57975040538632,0.7705180625846244
+4,transport_emissions_percap_tCO2,Transport emissions per capita (t CO2),0.13537445883520738,0.08341070537212059,0.672039841181123
+4,transport_share_of_agrifood_pct,Transport share of agrifood emissions (%),10.918398421235148,4.763281466750967,1.0737978561828974
+4,international_share_emissions,International share of transport emissions,0.9903084453750549,0.7426757384746254,0.934994165942631
+4,import_dependence_mass_pct,"Import dependence, mass basis (%)",60.61453051157126,36.059250763535815,0.9621705758998673
+4,road_share_emissions,Road share of transport emissions,0.010824867724920409,0.2978038632641905,-1.264561317739725
+4,maritime_share_emissions,Maritime share of transport emissions,0.7764390576830258,0.4993721907646182,1.3005427220701913
+4,air_share_emissions,Air share of transport emissions,0.20857235453063425,0.1369934220780154,0.6791849597291649
+4,railIWW_share_emissions,Rail/IWW share of transport emissions,0.004163720061419314,0.0658305238931759,-0.5919573180101356
+4,road_intensity_kgCO2_per_t,Road-specific emission intensity (kg CO2/t),2.5640934913984865,31.882687527453086,-0.6144352527331322
+4,distance_intensity_tkm_per_t,Transport-distance intensity (tkm/t),5976.803030703477,3300.7553359005706,1.0451361348599464
+4,domestic_distance_intensity_tkm_per_t,Domestic distance intensity (tkm/t),33.344621798172135,259.8891306209648,-0.7460525382813981
+4,international_distance_intensity_tkm_per_t,International distance intensity (tkm/t),10324.502914654875,8760.804603317965,0.43125814920772465
+Unstable_Mixed,transport_emissions_per_tonne_kgCO2,Transport emissions intensity (kg CO2/t),73.58036251793827,74.57975040538632,-0.017887943250723275
+Unstable_Mixed,transport_emissions_percap_tCO2,Transport emissions per capita (t CO2),0.0935480291727422,0.08341070537212059,0.13110456852988608
+Unstable_Mixed,transport_share_of_agrifood_pct,Transport share of agrifood emissions (%),3.3962956208582575,4.763281466750967,-0.23847905435534777
+Unstable_Mixed,international_share_emissions,International share of transport emissions,0.8085960939135098,0.7426757384746254,0.24889744381385112
+Unstable_Mixed,import_dependence_mass_pct,"Import dependence, mass basis (%)",39.1173621864717,36.059250763535815,0.11982860139101431
+Unstable_Mixed,road_share_emissions,Road share of transport emissions,0.2963224263540489,0.2978038632641905,-0.0065278917285102045
+Unstable_Mixed,maritime_share_emissions,Maritime share of transport emissions,0.5149445001574567,0.4993721907646182,0.07309590595199361
+Unstable_Mixed,air_share_emissions,Air share of transport emissions,0.1523549816455103,0.1369934220780154,0.14575993045345392
+Unstable_Mixed,railIWW_share_emissions,Rail/IWW share of transport emissions,0.036378091842984024,0.0658305238931759,-0.28272233360550864
+Unstable_Mixed,road_intensity_kgCO2_per_t,Road-specific emission intensity (kg CO2/t),23.811797824341056,31.882687527453086,-0.16914314337223968
+Unstable_Mixed,distance_intensity_tkm_per_t,Transport-distance intensity (tkm/t),3270.6148369846437,3300.7553359005706,-0.01177143613730034
+Unstable_Mixed,domestic_distance_intensity_tkm_per_t,Domestic distance intensity (tkm/t),200.02448049339807,259.8891306209648,-0.19714525155820292
+Unstable_Mixed,international_distance_intensity_tkm_per_t,International distance intensity (tkm/t),8149.097910945877,8760.804603317965,-0.16870485444524316
